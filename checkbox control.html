@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Checkbox Control</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Form Container */
+.container{
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    width: 250px;
+    text-align: center;
+}
+
+/* Title */
+h2{
+    margin-bottom: 20px;
+}
+
+/* Checkbox Style */
+label{
+    display: block;
+    margin: 12px 0;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+input[type="checkbox"]{
+    margin-right: 8px;
+    transform: scale(1.2);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Subject Selection</h2>
+
+    <form>
+        <label>
+            <input type="checkbox" name="maths">
+            Maths
+        </label>
+
+        <label>
+            <input type="checkbox" name="physics">
+            Physics
+        </label>
+    </form>
+</div>
+
+</body>
+</html>

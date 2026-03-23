@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #FFFF00, #80deea);
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+li {
+    float: left;
+}
+
+li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+    border-radius: 5px;
+    margin: 5px 2px;
+}
+
+li a.active {
+    background-color: #0C06F7;
+}
+
+li a:hover:not(.active) {
+    background-color: #FFFFFF;
+    transform: scale(1.05);
+}
+
+.content {
+    padding: 20px;
+    margin-top: 70px;
+    background-color: #0C06F7;
+    min-height: 1500px;
+    border-radius: 10px;
+}
+</style>
+</head>
+<body>
+
+<ul>
+ <li><a class="active" href="">Home</a></li>
+  <li><a href="LineHeight.html">News</a></li>
+  <li><a href="HoverEffect.html">Contact</a></li>
+  <li><a href="Opacity.html">About</a></li>
+</ul>
+
+<div class="content">
+<h1>Fixed Top Navigation Bar</h1>
+<h2>Scroll this page to see the effect</h2>
+<h2>The navigation bar will stay at the top of the page while scrolling</h2>
+
+<p>Some text some text some text some text..</p>
+<p>Some text some text some text some text..</p>
+<p>Some text some text some text some text..</p>
+<p>Some text some text some text some text..</p>
+<p>Some text some text some text some text..</p>
+<p>Some text some text some text some text..</p>
+<p>Some text some text some text some text..</p>
+<p>Some text some text some text some text..</p>
+</div>
+
+</body>
+</html>

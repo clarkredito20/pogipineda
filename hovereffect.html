@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #fceabb, #f8b500);
+    margin: 0;
+    padding: 60px;
+    text-align: center;
+}
+
+.container {
+    background-color: white;
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #b71c1c;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+img {
+    opacity: 0.5;
+    filter: alpha(opacity=50); 
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    margin: 10px;
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+img:hover {
+    opacity: 1.0;
+    filter: alpha(opacity=100); 
+    transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Image Transparency</h1>
+    <p>The <b>opacity</b> property is often used together with the <code>:hover</code> selector to change the opacity on mouse-over:</p>
+    
+    <img src="img5.gif" alt="AU logo" width="170" height="100">
+    <img src="img8.gif" alt="IT logo" width="170" height="100">
+    <img src="img9.gif" alt="AU logo" width="170" height="100">
+
+    <p><b>Note:</b> In IE, a !DOCTYPE must be added for the :hover selector to work on other elements than the <code>a</code> element.</p>
+</div>
+
+</body>
+</html>

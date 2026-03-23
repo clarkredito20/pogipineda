@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>School ID Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        form {
+            text-align: center;
+        }
+
+        #preview {
+            width: 150px;
+            height: 150px;
+            border: 1px solid black;
+            display: none;
+            margin: 0 auto;
+            object-fit: cover;
+            object-position: center;
+        }
+    </style>
+</head>
+<body>
+
+<h2>School ID Registration</h2>
+
+<form>
+
+    <!-- Picture Preview -->
+    <img id="preview" alt="2x2 Picture Preview"><br><br>
+
+    <label>Upload 2x2 Picture</label><br>
+    <input type="file" accept="image/*" onchange="previewImage(event)"><br><br>
+
+    <label>Last Name</label><br>
+    <input type="text" value=""><br><br>
+
+    <label>First Name</label><br>
+    <input type="text" value=""><br><br>
+
+    <label>Gender</label><br>
+    <select>
+        <option selected>Male</option>
+        <option>Female</option>
+    </select><br><br>
+
+    <label>Course</label><br>
+    <input type="text" value=""><br><br>
+
+    <label>Year Level</label><br>
+    <select>
+        <option selected>1st Year</option>
+        <option>2nd Year</option>
+        <option>3rd Year</option>
+        <option>4th Year</option>
+    </select><br><br>
+
+    <label>Email</label><br>
+    <input type="email" value=""><br><br>
+
+    <label>Birthdate</label><br>
+    <input type="date" value=""><br><br>
+
+    <label>Address</label><br>
+    <input type="text" value=""><br><br>
+
+    <label>Guardian</label><br>
+    <input type="text" value=""><br><br>
+
+    <label>Contact Number</label><br>
+    <input type="tel" value=""><br><br>
+
+    <input type = "submit" name = "submit" value = "Submit" />
+	<input type = "reset" name = "reset"  value = "Reset" />
+	<input type = "button" name = "ok" value = "OK" />
+	<button type="reset">Clear</button>
+
+
+    
+
+</form>
+
+<script>
+function previewImage(event) {
+    const image = document.getElementById("preview");
+    image.src = URL.createObjectURL(event.target.files[0]);
+    image.style.display = "block";
+}
+</script>
+
+</body>
+</html>

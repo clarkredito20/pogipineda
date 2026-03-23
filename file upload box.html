@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>File Upload Box</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Upload Container */
+.upload-box{
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 300px;
+}
+
+h2{
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* File Input Style */
+input[type="file"]{
+    border: 2px dashed #2575fc;
+    padding: 20px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+button{
+    margin-top: 20px;
+    background: #2575fc;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #1b5fd9;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="upload-box">
+    <h2>Upload Image</h2>
+    <form>
+        <input type="file" name="fileupload" accept="image/*"><br>
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>

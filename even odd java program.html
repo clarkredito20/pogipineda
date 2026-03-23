@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Even Odd Java Program</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:white;
+    padding:30px;
+    width:500px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+h1{
+    text-align:center;
+    color:#4e73df;
+}
+
+code{
+    display:block;
+    background:#f8f9fc;
+    padding:15px;
+    border-radius:10px;
+    color:#e74a3b;
+    font-family: Consolas, monospace;
+    white-space:pre-wrap;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    background:#1cc88a;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#17a673;
+    transform:scale(1.05);
+}
+
+.result{
+    margin-top:15px;
+    font-weight:bold;
+    text-align:center;
+    font-size:18px;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(-20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Even or Odd Checker</h1>
+
+    <code>
+public class EvenOdd {
+    public static void main(String[] args) {
+        int number = 7;
+
+        if(number % 2 == 0) {
+            System.out.println("Even Number");
+        } else {
+            System.out.println("Odd Number");
+        }
+    }
+}
+    </code>
+
+    <div style="text-align:center;">
+        <button onclick="checkNumber()">Check Result</button>
+    </div>
+
+    <div class="result" id="output"></div>
+</div>
+
+<script>
+function checkNumber(){
+    let number = 7;
+    if(number % 2 === 0){
+        document.getElementById("output").innerHTML = "Output: Even Number";
+    } else {
+        document.getElementById("output").innerHTML = "Output: Odd Number";
+    }
+}
+</script>
+
+</body>
+</html>

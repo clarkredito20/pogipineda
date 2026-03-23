@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #FFFF00, #80deea);
+}
+
+ul {
+    list-style-type: none;
+    margin: 30px auto;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    max-width: 700px;
+}
+
+li {
+    float: left;
+    border-right: 1px solid #bbb;
+}
+
+li:last-child {
+    border-right: none;
+}
+
+li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+li a.active {
+    background-color: #4CAF50;
+}
+
+li a:hover:not(.active) {
+    background-color: #111;
+    transform: scale(1.05);
+}
+
+li.right {
+    float: right;
+}
+</style>
+</head>
+<body>
+
+<ul>
+  <li><a class="active" href="">Home</a></li>
+  <li><a href="LineHeight.html">News</a></li>
+  <li><a href="HoverEffect.html">Contact</a></li>
+  <li class="right"><a href="Opacity.html">About</a></li>
+</ul>
+
+</body>
+</html>

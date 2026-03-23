@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    font-family: 'Verdana', Geneva, Tahoma, sans-serif;
+    background-color: #7600bc;
+    margin: 0;
+    padding: 50px;
+    text-align: center;
+}
+
+.box1 {
+    position: relative;
+    background: url('img2.webp') no-repeat center center;
+    background-size: cover;
+    color: red;
+    padding: 150px;
+    margin: 130px auto;
+    max-width: 800px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.box1::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+    border-radius: 15px;
+    z-index: 0;
+}
+
+.box1 h1,
+.box1 p {
+    position: relative;
+    z-index: 1;
+}
+
+.box2 {
+    position: relative;
+    background: url('img1.jpg') no-repeat center center;
+    background-size: cover;
+    color: red;
+    padding: 50px;
+    margin: 30px auto;
+    max-width: 800px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.box2::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+    border-radius: 15px;
+    z-index: 0;
+}
+
+.box2 h1,
+.box2 p {
+    position: relative;
+    z-index: 1;
+}
+</style>
+</head>
+<body>
+
+<div class="box1">
+    <h1>Hello World</h1>
+    <p>
+    Arellano University (AU) is a private, coeducational and nonsectarian university located in Manila, Philippines. 
+    It was founded in 1938 as a law school by Florentino Cayco, Sr.
+    </p>
+</div>
+
+<div class="box2">
+    <h1>Second Box Heading</h1>
+    <p>
+    This is another example paragraph with a different background image. The text is still readable thanks to the overlay.
+    </p>
+</div>
+
+</body>
+</html>
